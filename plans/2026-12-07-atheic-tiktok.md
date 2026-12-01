@@ -1,268 +1,296 @@
-# TikTok plan: @atheic, Monday 7 to Sunday 13 December 2026
+# TikTok plan: Inner Compass (@atheic), Monday 7 to Sunday 13 December 2026
 
 Drafts only. Nothing here is posted or scheduled.
 
 ---
 
-## 1. Niche assumption and positioning
+## 1. Where the account is, and the positioning
 
-**Assumption:** the @atheic TikTok profile couldn't be read, so this plan assumes it covers the same ground as Instagram @reeltime_68 (Tony Prince): character, psychology, unscripted emotion, self-awareness and "awakening". If @atheic is actually about something else, the formats still work but the topics need swapping.
+**What this is based on:** a screenshot of the @atheic profile shared by the user, plus the Instagram @reeltime_68 posts listed in the brief. Earlier drafts of this plan assumed the niche from Instagram. That assumption is replaced by the profile itself.
 
-**TikTok positioning (one line):** Hard choices and unscripted scenes that show you who you are when nobody's watching.
+- Display name "Inner Compass" (with the compass emoji), @atheic. 137 followers, 225 following, 532 likes.
+- Bio: "Awaken the inner compass. Look past the surface matrix. Unraveling illusion, navigating reality." Plus a Stripe tip jar link.
+- Views sit at roughly 260 to 295 per video. Small, but steady: TikTok is consistently testing each post with a few hundred people, so the job this week is getting those people to comment, vote and come back for the next part.
 
-Suggested TikTok bio to match: "Hard choices. Unscripted scenes. What would you actually do?"
+**What's pinned and what it tells us:**
 
-What the Instagram data says, and how it shapes TikTok:
+- **"The Wallet" interactive series.** Part 1 (21:00, a boy in a beanie in the rain near a police station, $20,000 cash, $2,000,000 reward card, 260 views), Part 3 "You voted DOOR" (281 views), and a part opening "Last time, the vote…". Viewers vote in the comments and the vote decides what happens next. The HUD overlay (cash, reward, clock, part number) makes it look like a game. This is the most distinctive thing on the account and it is the backbone of this week: three new parts, Monday, Thursday and Sunday.
+- **"Why reality feels like it's shifting."** Part 1 "The first crack" (295 views, the best on the profile) and Part 2 "Time & pacing" (289). Pencil-sketch, illustrated, text-on-image explainer. This gets a Part 3.
+- **"INNER COMPASS" text cards** on cream and mint ("5 lies you've been told", "What we call it vs."). Photo mode, branded. One of these this week.
 
-- The wallet dilemma got the best comment rate. On TikTok, comments and stitches are what push a small account onto the For You page, so dilemmas get two slots plus a follow-up.
-- The "one look says a thousand words" post was the most viewed. TikTok rewards faces and real emotion, so the character piece gets a slot and a reply-video follow-up built off the comments.
-- The 7-day autopilot series stalled at Day 2. Rather than restart it daily, it gets finished in one save-worthy photo mode post.
-- No "DM to earn", no generic hustle quotes. Everything here asks the viewer a question about themselves, not for money.
+**Positioning (one line):** Inner Compass is where you test what you'd really do: interactive moral stories you steer in the comments, and short explainers on seeing past the script you've been handed.
 
-A note on the Instagram plan: when this was written, the Instagram plan for the same week (`plans/2026-12-07-reeltime_68-instagram.md`) didn't exist yet. Where a video below can go on both, it says what changes. Once that file lands, check you're not posting the identical piece on both apps on the same day. Stagger by at least a day, TikTok first.
-
-**Account setting to check before Monday:** stay on a Personal (or Creator) account, not Business. Business accounts only get the Commercial Music Library, which cuts the sound options. You still get analytics on a personal account.
+That keeps the bio's language ("illusion", "navigating reality") but points it at the viewer's own choices and habits rather than at "them". That matters for the next section.
 
 ---
 
-## 2. The week at a glance
+## 2. Before Monday: drafts and the removed video
+
+One video ("Watch this, we were told in 2009", a reused clip of a man talking) was taken down for a Community Guidelines violation. The top draft of the 11 is also someone else's clip, watermarked @darkdiscoveriesplus ("This video is 10 years old and has never been more relevant").
+
+**Don't post that draft.** Reasons:
+
+- **Removal risk.** Reposted clips with another account's watermark get flagged for unoriginal content and can be taken down. A second violation this close to the first is how accounts end up with restricted reach or a ban on going live.
+- **No credit for originality.** TikTok's recommendation system pushes reposted or lightly edited clips down. Even if it stays up, it won't reach the For You page the way your own work does.
+- **Wrong signal.** Your best numbers come from things only you make (The Wallet, the illustrated explainers). Reposts teach TikTok your account is a clip page.
+
+**Go through all 11 drafts** and delete or keep private anything built on someone else's footage. If an idea in a reposted clip is genuinely good, remake it: your own narration over your own visuals (the pencil-sketch style, your own phone footage, or text cards), saying it in your own words.
+
+**Steer clear of "they lied to us" claims you can't back up** ("we were told in 2009…", hidden truths, cover-ups). That's the kind of thing that triggers misinformation flags, and it's probably what caught the removed video. "Look past the surface matrix" works much better on TikTok when it's about perception, habit and psychology: how your brain edits reality, why time feels faster, the scripts you run on autopilot. Same mood, nothing to fact-check, nothing to flag.
+
+**Tip jar:** leave it in the bio and never ask for tips in videos. Once the Wallet series has regulars, one line in a pinned comment at the end of a story arc ("if you've enjoyed the story, there's a tip jar in my bio, no pressure") is plenty. Nothing like the old "DM to earn 1 to 5k" posts.
+
+**Account check:** stay on a Personal or Creator account, not Business. Business accounts are limited to the Commercial Music Library.
+
+---
+
+## 3. The week at a glance
 
 | Day | Post | Format | Length | Time (UK) |
 | --- | --- | --- | --- | --- |
-| Mon 7 | "11:39pm" Pt 1: the wallet | Stitch-able dilemma, POV | 15 to 18s | 7.30pm |
-| Tue 8 | The last look | Character / unscripted emotion | 20 to 25s | 8.00pm |
-| Wed 9 | Why you turn 15 again at Christmas | Talking head (green screen optional) | 35 to 45s | 7.00pm |
-| Thu 10 | Playing your line | Reply to a comment with video | 15 to 25s | 8.00pm |
-| Fri 11 | The Christmas bonus | Stitch-able dilemma, green screen | 18 to 22s | 6.00pm |
-| Sat 12 | Autopilot reset, all 7 days | Photo mode | 8 slides | 11.00am |
-| Sun 13 | "11:39pm" Pt 2 | Reply to a comment with video | 25 to 35s | 8.00pm |
+| Mon 7 | The Wallet, Part N | Interactive story, illustrated + HUD, comment vote | 30 to 45s | 7.30pm |
+| Tue 8 | The look | Filmed character piece, unscripted emotion | 20 to 25s | 8.00pm |
+| Wed 9 | Why reality feels like it's shifting, Part 3 | Illustrated explainer, your own narration | 40 to 55s | 7.00pm |
+| Thu 10 | The Wallet, Part N+1 | Reply to the deciding vote with video | 30 to 45s | 8.00pm |
+| Fri 11 | The Christmas bonus | Standalone stitch-able dilemma | 18 to 22s | 6.00pm |
+| Sat 12 | Inner Compass: 7 days off autopilot | Photo mode, branded cards | 9 slides | 11.00am |
+| Sun 13 | The Wallet, Part N+2 | Reply to the deciding vote with video | 30 to 45s | 8.00pm |
 
-Six videos and one photo post. If the week gets away from you, drop Thursday first, then Saturday. Monday, Tuesday, Friday and Sunday are the core.
+Six videos and one photo post. Three Wallet parts give each vote a 2 to 3 day window, which is long enough to collect comments at 260 to 295 views a post and short enough that people remember the story.
 
-On times: with a small following these are a starting point, not a rule. After two weeks check Analytics > Followers > "Follower activity" and move to whatever hours they're actually on.
+If the week gets away from you, drop Friday first, then Tuesday. The three Wallet parts and Wednesday's explainer are the core.
+
+**On "Part N":** the profile shows Parts 1 and 3 and an unnumbered "Last time, the vote…" part. Check which part number is next and use it. Below, Monday is Part N, Thursday N+1, Sunday N+2.
+
+**On times:** these are a starting point. After two weeks check Analytics > Followers > Follower activity and move posts to when your followers are actually on.
 
 ---
 
-## 3. Day by day
+## 4. Day by day
 
-### Monday 7 December: "11:39pm" Pt 1, the wallet
+### Monday 7 December: The Wallet, Part N
 
-- **Concept:** the Instagram wallet dilemma rebuilt for TikTok. It already proved it gets people talking. TikTok hasn't seen it, and this version is shot, not written, and ends on a frame made for stitching.
-- **Format:** POV dilemma, filmed at night, hands and face. Stitch-able ending.
+- **Concept:** pick up exactly where the last vote left the boy, introduce one new complication, and end on a two-option vote. The story beats below are written so they slot in after "You voted DOOR" and the following part. Swap the bracketed details to match what has actually happened.
+- **Format:** illustrated panels in the same style as earlier parts, same HUD (cash, reward, clock, part number). Your own voiceover narration.
+- **New mechanic to introduce this week:** the reward card has a deadline. Turn it over: "Offer expires at midnight." The clock in the HUD now matters. Every part, the clock moves on and the pressure goes up.
 - **First 2 seconds:**
-  - Spoken: "It's 11:39pm and you've just found this." (wallet held up to camera)
-  - On-screen text: "$20,000 inside. Nobody saw you."
+  - Spoken: "You voted [last vote]. Here's what happened."
+  - On-screen text: "THE WALLET, Part N" with HUD showing $20,000 / $2,000,000 / [clock, e.g. 21:40]
 - **Beat outline:**
-  - 0 to 2s: hook as above. Streetlight or single lamp, dark around you.
-  - 2 to 6s: thumb through the cash. Pull out a card. Close-up on text you've written on it: "Return this wallet and receive $2,000,000."
-  - 6 to 9s: look up and around. Nobody there.
-  - 9 to 12s: your phone buzzes. Unknown number: "Keep the cash. Bin the card. Trust me." Hold on your face reading it.
-  - 12 to 15s: clean question frame, plain background, text only:
-    "A: return it for the $2M
-    B: keep the $20K and walk
-    C: something else"
-    Spoken: "What do you do? Stitch this."
-  - 15 to 18s: 3 seconds of silence on the question frame. This is the bit stitchers clip, so keep it still and readable.
-- **Caption:** "Nobody saw you. The card says $2 million. The text says don't. What do you actually do? Part 2 is Sunday and the top comment decides what happens."
-- **Hashtags:** #moraldilemma #whatwouldyoudo #pov #psychology
-- **Sound:** low suspense ambient or cinematic drone from the TikTok sound library at 10 to 15% under your voice. Phone buzz as a real sound effect.
-- **Pinned comment:** "Part 2 on Sunday. Whatever answer has the most likes, that's what I do next."
-- **Add to playlist:** "11:39pm" (see section 4).
-- **Shared with Instagram?** Yes, it can go up as a Reel. Changes for Instagram: no "Stitch this" (say "tell me in the comments"), drop the 3-second silent hold, add a longer caption that tells the story in text for people watching on mute, and remove the TikTok watermark (export from CapCut or your camera roll, not a TikTok download). Post it on Instagram no earlier than Tuesday.
+  - 0 to 2s: hook as above, first panel of the boy where we left him.
+  - 2 to 5s: "Previously" in three quick panels (found the wallet, the reward card, the [door]). Keep it to 3 seconds: new viewers need it, regulars will skip it otherwise.
+  - 5 to 15s: what's behind the [door] / what the last choice led to. Narration, short sentences.
+  - 15 to 22s: he flips the reward card. "Offer expires at midnight." HUD clock flashes.
+  - 22 to 30s: the complication. A man in a long coat steps out of the rain: "That's mine. Hand it over." But he says there was $15,000 in it. The HUD cash reads $20,000.
+  - 30 to 36s: vote frame, held for 4 seconds, plain and readable:
+    "Comment GIVE: hand it to him.
+    Comment ASK: ask him what else is inside."
+- **Caption:** "He says it's his. He's wrong about the money. GIVE or ASK? The most-liked vote decides Part N+1 on Thursday."
+- **Hashtags:** #thewallet #interactivestory #whatwouldyoudo #moraldilemma #innercompass
+- **Sound:** rain ambience plus a low suspense drone. Use the same two sounds every part so the series is recognisable with the screen off.
+- **Pinned comment:** "Vote GIVE or ASK. I count the likes on Wednesday night. Start from Part 1 in the playlist on my profile."
+- **Add to playlist:** "The Wallet".
+- **Shared with Instagram?** Instagram had the original wallet dilemma post and it got the best comment rate there, so yes, a Reel version can work. Changes for Instagram: call it a story ("the one you all argued about") since Instagram followers haven't seen the TikTok parts, explain the voting in the caption, give voting a single keyword ("comment GIVE or ASK"), and remove the TikTok watermark by exporting from your editor, not from TikTok. Post it on Instagram no earlier than Tuesday.
 
 ---
 
-### Tuesday 8 December: The last look
+### Tuesday 8 December: The look
 
-- **Concept:** your most-viewed Instagram idea, done as a pure acting piece. One take. No words after the first one. The viewer writes the line.
-- **Format:** character / unscripted emotion. POV: you're across the table from him.
+- **Concept:** the one filmed, face-to-camera piece of the week. Your most viewed Instagram post was the "one look says a thousand words" idea. This brings it to TikTok as unscripted emotion: the face of someone who knows the right thing to do and doesn't want to do it. It ties into the Wallet without needing it.
+- **Format:** character piece, one continuous take, phone at eye level, close.
 - **First 2 seconds:**
   - Spoken: "Don't." Then silence.
-  - On-screen text: "He's about to walk out. What does he say first?"
-- **Beat outline (one continuous take, phone at eye level, close):**
-  - 0 to 2s: "Don't." Eyes straight down the lens.
-  - 2 to 8s: a smile that starts and doesn't make it. Eyes drift to something off camera.
-  - 8 to 14s: you go to speak twice and stop. One breath out.
-  - 14 to 20s: stand, half out of frame, stop. Turn back. Hold the look.
-  - 20 to 23s: cut to black. Text: "Write his last line. I'll play the best one Thursday."
-- **Direction for yourself:** decide privately who he's leaving and why, but don't show it. The less you explain, the more people write in.
-- **Caption:** "No script. One look. What does he say before he goes? Best line gets played on Thursday."
-- **Hashtags:** #acting #actingchallenge #unscripted #pov
-- **Sound:** original audio. Room tone only, or a very quiet sparse piano bed. No trending song here, it kills the tension.
-- **Duet setting:** on. Pinned comment: "Duet this and answer him."
-- **Shared with Instagram?** Yes, it's the closest cousin to the Instagram "one look" post. For Instagram: post it a day later, keep it identical but swap the end card to "Comment his last line", and lead the caption with the question since Instagram crops the caption sooner.
+  - On-screen text: "The second before you do the wrong thing. What's he telling himself?"
+- **Beat outline:**
+  - 0 to 2s: "Don't." Straight down the lens.
+  - 2 to 8s: a half smile that doesn't hold. Eyes drop to something in his hands, below frame.
+  - 8 to 14s: starts to speak twice, stops. One breath out.
+  - 14 to 20s: looks off to the side as if someone just called his name. Back to camera. Holds.
+  - 20 to 23s: black. Text: "Write what he's telling himself."
+- **Direction for yourself:** decide privately what he's holding and what he's about to do. Don't show it. The less you explain, the more people write.
+- **Caption:** "No script. One look. What's the lie he's telling himself right now?"
+- **Hashtags:** #acting #unscripted #selfawareness #innercompass
+- **Sound:** original audio. Room tone, or a very faint sparse piano bed. No trending song, it kills the tension.
+- **Duet:** on. Pinned comment: "Duet this and answer him."
+- **Shared with Instagram?** Yes, it's the closest cousin to the Instagram "one look" post. Post it there a day later, same video, end card changed to "Comment what he's telling himself", and the question at the start of the caption because Instagram cuts captions short.
 
 ---
 
-### Wednesday 9 December: Why you turn 15 again at Christmas
+### Wednesday 9 December: Why reality feels like it's shifting, Part 3
 
-- **Concept:** the "your old script" awakening idea, pinned to something everyone is about to live through: going home for Christmas and slipping back into the person your family still thinks you are.
-- **Format:** talking head. Optional green screen with a photo of a set Christmas dinner table behind you.
+- **Concept:** continue the series that holds your best-viewed video. Part 1 was "the first crack", Part 2 "time and pacing". Part 3 is "the old script", the same idea as the Instagram "Reality isn't breaking, your old script is" posts, with a December angle: going home for Christmas and becoming who your family still thinks you are.
+- **Format:** pencil-sketch / illustrated panels, text on image, your own narration recorded on your phone. No borrowed footage.
 - **First 2 seconds:**
-  - Spoken: "If you go home for Christmas and turn into your 15-year-old self, it's not you. It's the script."
-  - On-screen text: "Why you regress at Christmas"
-- **Script (about 40 seconds):**
-  - "Your family learned a version of you years ago. The quiet one. The funny one. The one who fixes everyone's mood."
-  - "And the second you walk in, they hand you the same lines. So you read them."
-  - "Three you'll catch yourself saying." (text on screen for each)
-    - "'I'm fine.' When you're not."
-    - "Going small the moment one particular person walks in."
-    - "Making the joke so nobody has to talk about the real thing."
-  - "You don't have to rewrite the whole thing this year. Pick one line you won't say. Just one."
-  - "So what part do they still cast you in?"
-- **Caption:** "You've grown up. The script at home hasn't. What role does your family still cast you in?"
-- **Hashtags:** #selfawareness #christmas #familydynamics #psychology
-- **Sound:** your voice, with a soft ambient or lo-fi bed underneath at low volume.
-- **Shared with Instagram?** Yes, works well as a Reel. For Instagram: trim to 30 seconds by cutting to two lines from the script rather than three, add captions burned in (more people watch Instagram on mute), and change the CTA to "Send this to whoever you're going home with."
+  - Spoken: "Reality isn't breaking. The script you've been running is."
+  - On-screen text: "Why reality feels like it's shifting, Part 3: The old script"
+- **Script (about 45 seconds):**
+  - "In Part 2 we talked about why time feels like it's speeding up. This is the other half."
+  - "Your brain doesn't record life. It predicts it, from a script it wrote years ago. Who you are. How people treat you. What happens next."
+  - "When you change, the script stops matching. And that gap feels like the world going strange."
+  - "You'll feel it this month. Go home for Christmas, and in ten minutes you're fifteen again. The quiet one. The joker. The fixer."
+  - "That's not you going backwards. That's an old script and a room full of people still reading it."
+  - "This year, pick one line you won't say. Just one."
+  - "Which part do they still cast you in?"
+- **On-screen text beats:** "Your brain predicts, it doesn't record" / "When you change, the script stops matching" / "Christmas: same room, same lines" / "Pick one line you won't say".
+- **Caption:** "Part 3 of why reality feels like it's shifting. What role does your family still cast you in?"
+- **Hashtags:** #realityshift #selfawareness #psychology #christmas #innercompass
+- **Sound:** your narration over a soft ambient or lo-fi bed at low volume, the same bed as Parts 1 and 2 if you remember it.
+- **Add to playlist:** "Why reality feels like it's shifting".
+- **Note on claims:** everything here is about how perception works, not about anyone hiding anything. Keep it that way in edits.
+- **Shared with Instagram?** Yes. For Instagram, cut to 30 seconds (drop the Part 2 recap and the "your brain predicts" line), burn in captions, and change the CTA to "Send this to whoever you're going home with."
 
 ---
 
-### Thursday 10 December: Playing your line
+### Thursday 10 December: The Wallet, Part N+1
 
-- **Concept:** reply to the best comment on Tuesday's video with a video of you performing their line, same shirt, same light, same seat. It turns a viewer into a co-writer, and TikTok shows the comment sticker on screen, so the original commenter and their friends come back.
-- **Format:** reply to comment with video (tap the comment > the red video icon > upload or record).
+- **Concept:** the vote result, posted as a video reply to the comment that won. The comment sticker shows on screen, which pulls the voter (and their friends) back in.
+- **Format:** reply to comment with video. Same illustrated panels and HUD.
 - **First 2 seconds:**
-  - Spoken: the first words of their line, straight into it. No intro.
-  - On-screen text: the comment sticker appears automatically. Add small text: "You wrote it. I played it."
-- **Beat outline:** same frame as Tuesday. Deliver the line once, properly. Hold the silence after it. End on the look back.
-- **Backup if comments are thin:** "Same line, three people." Take one line ("I waited for you.") and play it three ways: angry, broken, relieved. Text before each: "1", "2", "3". Ask: "Which one's true?"
-- **Caption:** "You wrote it. Did I get him right?"
-- **Hashtags:** #acting #actingchallenge #unscripted #fyp is not needed, use #monologue
-- **Sound:** original audio only.
-- **Shared with Instagram?** Only if the Instagram version of Tuesday got comments. Otherwise keep this TikTok-only, it only makes sense next to the comment it answers.
+  - Spoken: "You voted [GIVE / ASK]. Big mistake. Or was it?"
+  - On-screen text: "THE WALLET, Part N+1" plus the comment sticker. HUD clock now [e.g. 22:15].
+- **Beat outline, if ASK won:**
+  - He asks what else is in the wallet. The man hesitates, then says "a photo". The boy checks. There's no photo. But there's a key he hadn't noticed.
+  - HUD: add a new item, "KEY".
+  - Vote: "Comment KEEP: keep the key, give back the wallet. Comment RUN: take everything and go."
+- **Beat outline, if GIVE won:**
+  - He hands it over. The man walks off without checking the money. Thirty seconds later the boy's phone buzzes, unknown number: "You gave it to the wrong man."
+  - HUD: cash $0, reward $2,000,000, clock running.
+  - Vote: "Comment FOLLOW: go after him. Comment POLICE: walk into the station."
+- **Caption:** "You chose. Now this. Vote for Part N+2, it drops Sunday."
+- **Hashtags:** #thewallet #interactivestory #chooseyourownadventure #innercompass
+- **Sound:** same rain and drone as Monday.
+- **Pinned comment:** "Vote below. Counting Saturday night."
+- **Add to playlist:** "The Wallet".
+- **Shared with Instagram?** Only if Monday's part went up there and got votes. Otherwise TikTok only.
 
 ---
 
 ### Friday 11 December: The Christmas bonus
 
-- **Concept:** a December dilemma where being honest costs you something. Built for comments and stitches.
-- **Format:** green screen over a mocked-up payroll email (make it in your Notes app or Canva, no real company name or logo), you reacting in the corner.
+- **Concept:** a standalone December dilemma, for people who don't know the Wallet yet. Being honest costs something. Built for stitches.
+- **Format:** green screen over a mock payroll email (make it in Notes or Canva, no real company name or logo), you reacting in the corner. Or do it in the illustrated style with a small HUD ("Bonus: £3,000 / Rent due: 18 Dec") to keep the look consistent.
 - **First 2 seconds:**
   - Spoken: "Payroll just paid your colleague's £3,000 Christmas bonus into your account."
   - On-screen text: "They're behind on rent. Nobody will notice till January."
 - **Beat outline:**
   - 0 to 2s: hook.
-  - 2 to 7s: point at the email. "Here's the catch. If you report it, payroll freezes both bonuses until the 15th of January. Yours too."
-  - 7 to 15s: options on screen, one at a time:
+  - 2 to 7s: "Here's the catch. Report it, and payroll freezes both bonuses until the 15th of January. Yours too."
+  - 7 to 15s: options, one at a time:
     "A: report it. Nobody gets paid before Christmas.
-    B: say nothing and transfer it to them yourself.
+    B: say nothing and send them the money yourself.
     C: say nothing. Not your mistake."
   - 15 to 18s: "Which one are you? Stitch it."
-  - 18 to 21s: 3 seconds still on the options frame.
+  - 18 to 21s: 3 seconds still on the options frame for stitchers to clip.
 - **Caption:** "Honest costs you Christmas. Quiet might cost you your job. A, B or C, and be real."
-- **Hashtags:** #moraldilemma #whatwouldyoudo #christmas #worklife
+- **Hashtags:** #moraldilemma #whatwouldyoudo #christmas #innercompass
 - **Sound:** low tension ambient, or a slowed festive instrumental from the library if you want the irony. Keep it under the voice.
-- **Pinned comment:** "Answer with A, B or C and why. I'll stitch the best reasons."
-- **Shared with Instagram?** Possible, but the stitch ending is TikTok-native. If it goes on Instagram, make it a carousel instead (slide 1 the email, slide 2 the catch, slides 3 to 5 the options, last slide "A, B or C?") so it isn't a straight repost.
+- **Pinned comment:** "A, B or C and why. If you like these, The Wallet is a whole story you vote on. Playlist on my profile."
+- **Shared with Instagram?** Better as an Instagram carousel than a straight repost: slide 1 the email, slide 2 the catch, slides 3 to 5 the options, last slide "A, B or C?".
 
 ---
 
-### Saturday 12 December: Autopilot reset, all 7 days
+### Saturday 12 December: Inner Compass, 7 days off autopilot
 
-- **Concept:** finishes the Instagram series that stalled at Day 2, in one post people save for January.
-- **Format:** photo mode, 8 slides. Plain dark background, big white text, one line per slide. Photo mode posts get swiped and saved, which is a strong signal.
-- **Slide 1 / hook (on-screen text):** "You're on autopilot. 7 days to switch it off before New Year."
-- **Spoken hook:** none, it's photo mode. Put the hook in the first slide and the caption's first line.
+- **Concept:** finishes the Instagram "you're on autopilot" reset that stalled at Day 2, in the branded Inner Compass card style. Something people save for the dead week between Christmas and New Year.
+- **Format:** photo mode, 9 slides, cream or mint background like the "5 lies" and "What we call it vs." posts, INNER COMPASS header on each.
+- **Hook:** no spoken hook. Slide 1 and the first line of the caption do the work.
 - **Slides:**
-  1. Cover as above.
+  1. "You're running on autopilot. 7 days to switch it off before 2027."
   2. Day 1: Phone down 30 minutes before bed.
-  3. Day 2: The first 10 minutes of your day belong to you. Not your inbox.
-  4. Day 3: Eat one meal with no screen. Notice how long you last.
-  5. Day 4: Catch yourself saying "I'm fine". Count how many times.
+  3. Day 2: The first 10 minutes of your day are yours. Not your inbox's.
+  4. Day 3: Eat one meal with no screen. See how long you last.
+  5. Day 4: Count how many times you say "I'm fine".
   6. Day 5: Walk for 10 minutes with no headphones.
   7. Day 6: Write down the sentence you keep not saying.
   8. Day 7: When a thought shows up, ask: whose voice is this?
-- **Caption:** "Save this for the dead week between Christmas and New Year. Which day would be hardest for you?"
-- **Hashtags:** #selfawareness #newyear #autopilot #mindset
-- **Sound:** calm ambient or soft piano from the library (photo mode needs a sound picked).
-- **Shared with Instagram?** Yes, as a carousel with the same slides at 1080x1350. For Instagram, Day 1 and Day 2 can say "(from earlier this month)" to tie it to the stalled series.
+  9. "Which day would be hardest for you?"
+- **Caption:** "Save this for the week between Christmas and New Year. Which day would be hardest?"
+- **Hashtags:** #innercompass #selfawareness #newyear #autopilot
+- **Sound:** calm ambient or soft piano from the library (photo mode needs one).
+- **Shared with Instagram?** Yes, as a carousel at 1080x1350. On Instagram, mark Day 1 and Day 2 "(from earlier this month)" to tie it to the stalled series.
 
 ---
 
-### Sunday 13 December: "11:39pm" Pt 2
+### Sunday 13 December: The Wallet, Part N+2
 
-- **Concept:** follow-up to Monday, posted as a reply to the top comment. The twist keeps the series going into next week.
-- **Format:** reply to comment with video. Same lamp, same jacket, wallet in hand.
+- **Concept:** Thursday's vote result, again as a reply to the winning comment. Ends on the week's biggest cliffhanger so people come back next week.
+- **Format:** reply to comment with video. Illustrated panels, HUD, clock now close to midnight.
 - **First 2 seconds:**
-  - Spoken: "Most of you said return it. So I rang the number on the card."
-  - On-screen text: "11:39pm, Part 2" (plus the comment sticker)
-- **Beat outline (adjust the opening line to whatever answer actually won):**
-  - 0 to 2s: hook.
-  - 2 to 10s: phone to your ear. On-screen subtitle for the voice on the line: "You found it. Good. Before I pay you, tell me what was in it."
-  - 10 to 16s: "Twenty grand. And the card." Subtitle: "And the photo?"
-  - 16 to 22s: you go back through the wallet. There's no photo. You look at the camera.
-  - 22 to 27s: question frame: "Do you tell them there's no photo, or hang up?"
-  - 27 to 30s: hold. "Part 3 next week."
-- **Caption:** "There was never a photo. Or was there? Tell them, or hang up?"
-- **Hashtags:** #moraldilemma #whatwouldyoudo #storytime #pov
-- **Sound:** same suspense bed as Part 1 so the series sounds like one thing.
-- **Add to playlist:** "11:39pm".
-- **Shared with Instagram?** Only if Part 1 went up on Instagram. If so, post it there as a Reel with "Part 2" in the cover text and link back in the caption.
+  - Spoken: "You voted [winning option]. It's 23:40. Twenty minutes left on the reward."
+  - On-screen text: "THE WALLET, Part N+2" plus the comment sticker. HUD clock 23:40, blinking.
+- **Beat outline:** play out the winning option in four or five panels. Whatever branch it is, end at the police station steps at 23:58 with the reward card in his hand and one last choice:
+  "Comment IN: walk inside and claim the $2,000,000.
+  Comment AWAY: walk away and keep whatever he's got left."
+  Hold the vote frame for 4 seconds, then text: "Part N+3 next week."
+- **Caption:** "Two minutes to midnight. IN or AWAY? This one decides how it ends."
+- **Hashtags:** #thewallet #interactivestory #whatwouldyoudo #innercompass
+- **Sound:** same rain and drone, with a clock tick added for the last 10 seconds.
+- **Pinned comment:** "Final vote of the week. IN or AWAY. Part N+3 next weekend."
+- **Add to playlist:** "The Wallet".
+- **Shared with Instagram?** Only if the series is running there too.
 
 ---
 
-## 4. TikTok features to use this week
+## 5. TikTok features to use this week
 
-**Reply to comments with video (Thursday and Sunday).** Tap a comment, tap the red camera icon, then record or upload. You can film the reply in your batch session and upload it later, as long as you leave the opening line flexible. The comment sticker shows on the video, which pulls the commenter back and shows everyone else you answer. Aim for one reply video a week as a habit, not just these two.
+**Playlists.** Two playlists on the profile:
 
-**Stitches (Monday and Friday).** Both dilemmas end on a still 3-second question frame so people have something clean to clip. Check Settings > Privacy > Stitch is set to "Everyone" before Monday. When someone stitches you, comment on their stitch and, if their answer is good, stitch it back the following week. Also go looking: search "what would you do" and "moral dilemma", find a video from the last few days with a strong premise, and stitch it with your own answer. That puts you in front of an audience that already likes this type of video.
+- "The Wallet": every part in order, starting from Part 1. Add each new part the day it goes up. Point to it in every pinned comment ("start from Part 1 in the playlist").
+- "Why reality feels like it's shifting": Parts 1, 2 and 3.
 
-**Duets (Tuesday).** Duet set to on so people can "answer him" side by side.
+If the playlist option isn't showing on your account, keep "Part N" in the on-screen title and caption, and keep Wallet Part 1 pinned so new viewers start at the beginning. (TikTok's paid "Series" feature is something else and not needed.)
 
-**Playlists for multi-part content.** Make two playlists on your profile: "11:39pm" (Monday Pt 1, Sunday Pt 2, then later parts) and "Autopilot reset" (Saturday's post, plus any follow-ups). If the playlist option isn't showing on your account yet, put "Pt 1", "Pt 2" in the on-screen text and caption, and pin Part 1 to your profile so new viewers start at the beginning. (TikTok's paid "Series" feature is a different thing and not needed here.)
+**Comment voting.** One rule, stated the same way every time: "Comment [WORD] or [WORD]. The most-liked vote wins. I count [day] night." Single-word options are easy to count and easy to like. Like a few votes on both sides yourself so the thread looks alive, and reply to the funniest or most passionate ones.
 
-**Pins.** Pin three videos once the week is up: whichever dilemma did best, the character piece, and the photo mode post. A new visitor should get the whole account in three taps.
+**Reply to comments with video.** Thursday and Sunday Wallet parts go up as replies to the comment that cast the deciding vote: tap the comment, tap the red camera icon, then upload. The voter sees their comment on screen and usually shares it. You can make the video in advance and upload it this way when the vote closes.
 
-**Pinned comments.** Every post above has one. It's where you set the next part up, so people come back.
+**Pins.** Keep Wallet Part 1 and Reality Shift Part 1 pinned. Swap the third pin for the latest Wallet part each week so the profile always shows where the story is.
 
-**First hour.** Stay on the app for 20 to 30 minutes after each post and reply to every comment. Early replies double the comment count and tell TikTok people are talking.
+**Stitches and duets.** Stitch set to Everyone (Settings > Privacy > Stitch) before Friday's bonus dilemma, and leave the 3-second still frame at the end. Duet on for Tuesday's character piece. When someone stitches you, comment on their stitch. Also go looking: search "what would you do" or "moral dilemma", find a video from the last few days with a strong premise, and stitch your own answer onto it. That's original content on top of someone else's prompt, which TikTok treats very differently from reposting their clip.
+
+**First hour.** Stay on the app for 20 to 30 minutes after each post and reply to every comment and vote.
 
 ---
 
-## 5. Daily 15-minute engagement routine
+## 6. Daily 15-minute engagement routine
 
 Do this once a day, ideally in the hour before you post.
 
-1. **Train the feed (3 minutes).** Search one keyword from this list, rotating daily: "moral dilemma", "what would you do", "acting challenge", "monologue", "self awareness", "people pleasing", "going home for christmas". Watch three or four videos all the way through and like them. This tells TikTok what your account is about, which helps it find your audience too.
-2. **Comment where your viewers are (6 minutes).** Find five videos in those searches posted in the last 24 hours, from accounts between roughly 5,000 and 200,000 followers. Leave a real comment on each: your actual answer to their dilemma, or one specific thing about a performance ("the second you look away is the bit that got me"). No "great video", no links, no "check out my page". A good comment near the top of a busy video gets profile visits on its own.
-3. **Answer your own comments (4 minutes).** Reply to everything on your last two videos. Pick one comment you could turn into a reply video and save it.
-4. **Save stitch material (2 minutes).** Add any strong dilemma or acting prompt you saw to a Favourites collection called "Stitch". You'll want a bank of them for weeks when ideas run dry.
+1. **Train the feed (3 minutes).** Search one keyword, rotating daily: "interactive story", "choose your own adventure", "moral dilemma", "what would you do", "self awareness", "why time feels faster", "illustrated story". Watch three or four videos to the end and like them. This teaches TikTok what your account is about, and that helps it find your audience too.
+2. **Comment where your viewers already are (6 minutes).** Pick five videos from those searches posted in the last 24 hours, by accounts with roughly 5,000 to 200,000 followers. Leave a real comment: your actual answer to their dilemma, or one specific reaction to their story. No "great video", no "check my page", no links. A good comment near the top of a busy video gets profile visits by itself, and your profile name "Inner Compass" does the rest.
+3. **Count and answer votes (4 minutes).** Reply to everything on your last two posts. On Wallet days, check which vote is leading and reply to the top vote so it stays visible.
+4. **Save material (2 minutes).** Add anything you could stitch, or any good dilemma idea, to a Favourites collection called "Stitch". Not to repost, to answer.
 
-Skip follow-for-follow and "engagement groups". They bring followers who never watch, which drags your numbers down.
+Skip follow-for-follow and engagement groups. You already follow 225 accounts. Followers who don't watch drag your views down.
 
 ---
 
-## 6. Batch-filming list
+## 7. Batch production list
 
-Two sessions. Session 1 covers five of the seven posts.
+Two sessions. The Wallet parts after Monday depend on votes, so Session 2 waits for the first vote to close.
 
-### Session 1: Sunday 6 December, evening (about 75 minutes)
+### Session 1: Sunday 6 December (about 90 minutes)
 
-Night is the look for the wallet videos, so do this after dark.
+**A. Write (15 minutes).** Script Monday's Wallet part and both branches of Thursday's. Fill in the bracketed details from your last part. Write Wednesday's narration out in full.
 
-**Kit:** phone, cheap tripod or a stack of books, one desk or floor lamp, a dark jacket or hoodie, a plain t-shirt, an old wallet, a wad of fake or real notes (prop money is fine, just film it so it reads as cash), a card with "Return this wallet and receive $2,000,000" written on it, a second phone or a friend to send you the text on cue.
+**B. Make panels (30 minutes).**
+- Wallet Part N: all panels, same character (beanie, rain, police station), same HUD layout. Make a HUD template once (cash, reward, clock, part number, item slot) and reuse it so every part matches.
+- Reality Shift Part 3: 6 to 8 pencil-sketch panels.
+- Friday bonus: mock payroll email screenshot, or illustrated panels if you're keeping it in style.
 
-Shoot in this order so you only change setup twice:
+**C. Record voice (15 minutes).** Phone voice memo in a small room with soft furnishings (a wardrobe or under a duvet works). Record Wallet Part N, Reality Shift Part 3 and the Friday dilemma lines, three takes each.
 
-1. **Lamp setup, jacket on.**
-   - Monday wallet Pt 1: every beat, plus the phone screen close-up (send yourself the text "Keep the cash. Bin the card. Trust me." and film the notification arriving).
-   - Sunday wallet Pt 2: film three openings ("Most of you said return it", "Most of you said keep it", "You couldn't agree, so I rang the number") so whichever answer wins, you're covered. Then the phone call, the search through the wallet, the look to camera.
-2. **Table setup, t-shirt, window or soft lamp light, phone at eye level.**
-   - Tuesday "The last look": do it five or six times. Don't watch back between takes. Pick the one where you forgot the camera was there.
-   - Thursday backup "Same line, three ways": "I waited for you" played angry, broken, relieved. Two takes each.
-3. **Talking-head setup, same seat, brighter light.**
-   - Wednesday "Turn 15 again at Christmas": film each script line as its own clip so you can cut it tight. If you're using green screen, record in the TikTok app with the green screen effect and a dinner-table photo saved in your camera roll.
-   - Friday "Christmas bonus": film your reaction and lines against a plain wall. Make the mock payroll email beforehand in Notes or Canva and screenshot it. You'll lay it behind you with the green screen effect when you post.
+**D. Film the character piece (20 minutes).** Plain t-shirt, sit by a window or one soft lamp, phone at eye level on books or a tripod. Do "The look" five or six times without watching back between takes. Pick the take where you forgot the camera.
 
-### Before Saturday: photo mode slides (about 15 minutes, any time)
+**E. Photo mode (10 minutes).** Build the 9 Inner Compass cards in Canva or CapCut from your cream or mint template: 1080x1920 for TikTok and a 1080x1350 copy for Instagram.
 
-Make the 8 slides in Canva or CapCut on your phone: 1080x1920 for TikTok, plus a 1080x1350 copy if it's going on Instagram too.
+Cut Monday, Tuesday, Wednesday and Friday in CapCut or the TikTok editor. Save each as a TikTok draft with caption, hashtags and sound already set.
 
-### Session 2: Thursday 10 December, evening (about 20 minutes)
+### Session 2: Wednesday 9 December, evening (about 45 minutes)
 
-- Tuesday's comments are in by now. Pick the best line, put the same t-shirt back on, same seat, same light, and record the Thursday reply.
-- Check Monday's comments. If one answer is clearly winning, re-record the Sunday opening line to quote it directly. Otherwise use one of the three you filmed on Sunday.
+- Count Monday's votes. Make Thursday's Wallet part from the winning branch (panels plus voiceover).
+- Make both branches of Sunday's part up to the police-station ending, which is the same either way. On Saturday night, count Thursday's votes and post the right branch on Sunday. Only the first few panels and the opening line differ, so this is about ten extra minutes, not a second video.
 
-### Edit and file
+### Files
 
-Cut everything in CapCut or the TikTok editor. Save finished files in your camera roll named by day (e.g. "Mon wallet pt1 final") so the Instagram versions come from the clean file, not a watermarked TikTok download. Save each one as a draft in TikTok with caption, hashtags and sound already set, then you only need to hit post on the day.
+Name finished files by day ("Mon wallet part N final") and keep them in your camera roll, so Instagram versions come from the clean export, not a watermarked TikTok download. Don't add anything to the drafts folder that uses someone else's footage.
