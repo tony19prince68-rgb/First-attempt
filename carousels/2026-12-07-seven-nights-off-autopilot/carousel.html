@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>7 nights off autopilot</title>
+<!--
+  Inner Compass carousel: "7 nights off autopilot".
+  Instagram @reeltime_68 (Mon 7 Dec, 1080x1350) and TikTok @atheic photo mode (Sat 12 Dec, 1080x1920).
+  Copy comes from plans/2026-12-07-reeltime_68-instagram.md. Edit the SLIDES array below, then run:
+    node render.js
+  Fonts are local (Inter / Inter Display and Noto Color Emoji installed on the machine), so it renders offline.
+-->
+<style>
+  :root {
+    --cream: #f7efe3;
+    --mint: #e3f1ea;
+    --ink: #1c2428;
+    --soft: #4b5a5e;
+    --green: #2c6650;
+    --line: rgba(28, 36, 40, 0.16);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #888; font-family: "Inter Display", Inter, "Helvetica Neue", Arial, sans-serif; color: var(--ink); }
+  .slide {
+    position: relative; overflow: hidden; margin: 0 0 24px 0;
+    display: flex; flex-direction: column;
+    -webkit-font-smoothing: antialiased;
+  }
+  .slide.cream { background: var(--cream); }
+  .slide.mint  { background: var(--mint); }
+  /* very faint paper grain so the flat colour does not look like a screen */
+  .slide::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .35;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.11  0 0 0 0 0.14  0 0 0 0 0.16  0 0 0 0.05 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+
+  /* ---------- formats ---------- */
+  /* Instagram 4:5. Everything inside 120px on all sides (grid crop safe). */
+  .ig { width: 1080px; height: 1350px; padding: 110px 120px 100px; }
+  /* TikTok 9:16. Text stays above y=1536 (bottom 20%) and left of x=940 (right-hand buttons),
+     and clear of the "Following / For You" bar at the top. */
+  .tt { width: 1080px; height: 1920px; padding: 230px 180px 0 100px; }
+  .tt .stage { flex: none; height: 1236px; } /* 230 + 1236 = 1466, footer sits at 1466-1500 */
+
+  .stage { flex: 1; display: flex; flex-direction: column; }
+
+  /* ---------- wordmark ---------- */
+  .mark { display: flex; align-items: center; gap: 14px; font-family: Inter, sans-serif; font-weight: 800;
+          font-size: 30px; letter-spacing: 7px; color: var(--ink); }
+  .mark .emoji { font-family: "Noto Color Emoji"; font-size: 32px; letter-spacing: 0; }
+  .mark-rule { height: 3px; width: 72px; background: var(--ink); margin-top: 22px; border-radius: 2px; }
+
+  .body { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+
+  /* ---------- type ---------- */
+  .kicker { display: flex; align-items: center; gap: 18px; font-family: Inter, sans-serif; font-weight: 800;
+            font-size: 36px; letter-spacing: 6px; text-transform: uppercase; color: var(--green); margin-bottom: 40px; }
+  .kicker svg { width: 44px; height: 44px; flex-shrink: 0; }
+  h1, h2 { font-weight: 800; letter-spacing: -1.5px; color: var(--ink); }
+  h1 { font-size: 104px; line-height: 1.04; }
+  h2 { text-wrap: balance; }
+  h2 { font-size: 80px; line-height: 1.1; }
+  .tt h1 { font-size: 104px; }
+  .tt h2 { font-size: 82px; }
+  .accent { color: var(--green); }
+  .sub { font-family: Inter, sans-serif; font-weight: 600; font-size: 50px; line-height: 1.25; color: var(--soft); letter-spacing: -0.5px; }
+  .rule { width: 120px; height: 8px; border-radius: 4px; background: var(--green); margin: 52px 0; }
+  .note { font-family: Inter, sans-serif; font-weight: 600; font-size: 32px; color: var(--soft); margin-top: 44px; letter-spacing: 0.5px; }
+
+  /* progress: seven nights as dots */
+  .dots { display: flex; gap: 16px; margin-top: 64px; }
+  .dots i { width: 22px; height: 22px; border-radius: 50%; border: 3px solid var(--green); display: block; }
+  .dots i.on { background: var(--green); }
+
+  /* CTA lines */
+  .cta-line { display: flex; align-items: center; gap: 30px; margin-bottom: 34px; }
+  .cta-line svg { width: 64px; height: 64px; flex-shrink: 0; }
+  .cta-line span { font-size: 76px; font-weight: 800; letter-spacing: -2px; line-height: 1.08; }
+  .tt .cta-line span { font-size: 74px; }
+
+  /* footer: handle + page number */
+  .foot { display: flex; justify-content: space-between; align-items: center; font-family: Inter, sans-serif;
+          font-weight: 700; font-size: 30px; color: var(--soft); letter-spacing: 0.5px; border-top: 2px solid var(--line); padding-top: 26px; }
+  .tt .foot { height: 70px; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+
+<script>
+// ---------------------------------------------------------------------------
+// COPY. Slides follow the Instagram plan (9 slides, one line of large text each).
+// Nights 3 to 7 are marked [suggested] in the plan: Tony to confirm before posting.
+// ---------------------------------------------------------------------------
+const NIGHTS = [
+  { n: 1, text: "Phone down 30 minutes before bed.", earlier: true },
+  { n: 2, text: "Your first ten minutes belong to you, not your phone.", earlier: true },
+  { n: 3, text: "Eat one meal with no screen. Notice what you reach for." },
+  { n: 4, text: "Say no to one thing you’d normally say yes to out of habit." },
+  { n: 5, text: "Write down one sentence you said today that sounded like someone else." },
+  { n: 6, text: "Take the long way home. No\u00a0headphones." },
+  { n: 7, text: "Ask yourself: what part of this year was I actually there for?" },
+];
+
+const FORMATS = {
+  ig: { handle: "@reeltime_68", earlierNote: "From the November series" },
+  tt: { handle: "@atheic", earlierNote: null }, // TikTok viewers never saw the November posts
+};
+
+const TOTAL = 9;
+const moon = `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M36 30.5A15 15 0 0 1 19.5 12a15 15 0 1 0 16.5 18.5z"/><path d="M34 9v5M31.5 11.5h5"/></svg>`;
+const icoSave = `<svg viewBox="0 0 64 64" fill="none" stroke="#2c6650" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h28a2 2 0 0 1 2 2v46L32 45 16 56V10a2 2 0 0 1 2-2z"/></svg>`;
+const icoMoon = `<svg viewBox="0 0 64 64" fill="none" stroke="#2c6650" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M50 40A21 21 0 0 1 26 15a21 21 0 1 0 24 25z"/></svg>`;
+const icoTalk = `<svg viewBox="0 0 64 64" fill="none" stroke="#2c6650" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14h44v28H30l-12 10V42h-8z"/></svg>`;
+
+function frame(fmt, idx, bg, inner) {
+  const f = FORMATS[fmt];
+  return `<section class="slide ${fmt} ${bg}" data-fmt="${fmt}" data-n="${idx}">
+    <div class="stage">
+      <div class="mark">INNER COMPASS <span class="emoji">\u{1F9ED}</span></div>
+      <div class="mark-rule"></div>
+      <div class="body">${inner}</div>
+      <div class="foot"><span>${f.handle}</span><span>${idx}/${TOTAL}</span></div>
+    </div>
+  </section>`;
+}
+
+function dots(n) {
+  return `<div class="dots">${[1,2,3,4,5,6,7].map(i => `<i class="${i <= n ? 'on' : ''}"></i>`).join('')}</div>`;
+}
+
+function build(fmt) {
+  const f = FORMATS[fmt];
+  const out = [];
+  // 1 COVER
+  out.push(frame(fmt, 1, 'cream', `
+    <h1>You’re not broken.<br><span class="accent">You’re on autopilot.</span></h1>
+    <div class="rule"></div>
+    <p class="sub">Here’s 7 nights to notice it.</p>`));
+  // 2 to 8 NIGHTS (alternate mint / cream, starting mint after the cream cover)
+  NIGHTS.forEach((night, i) => {
+    const bg = i % 2 === 0 ? 'mint' : 'cream';
+    const note = night.earlier && f.earlierNote ? `<p class="note">${f.earlierNote}</p>` : '';
+    out.push(frame(fmt, i + 2, bg, `
+      <div class="kicker">${moon}<span>Night ${night.n}</span></div>
+      <h2>${night.text}</h2>
+      ${note}
+      ${dots(night.n)}`));
+  });
+  // 9 CTA
+  out.push(frame(fmt, 9, 'cream', `
+    <div class="cta-line">${icoSave}<span>Save this.</span></div>
+    <div class="cta-line">${icoMoon}<span>Start tonight.</span></div>
+    <div class="cta-line" style="align-items:flex-start">${icoTalk}<span>Tell me which night was hardest.</span></div>`));
+  return out.join('\n');
+}
+
+document.getElementById('root').innerHTML = build('ig') + build('tt');
+</script>
+</body>
+</html>
